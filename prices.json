@@ -1,9 +1,9 @@
 {
   "product": "soja",
   "currency": "ARS",
-  "pricePerTn": 560000,
-  "priceDate": "2026-12-15",
-  "checkedAt": "2026-12-17T01:47:12Z",
+  "pricePerTn": 555000,
+  "priceDate": "2026-12-16",
+  "checkedAt": "2026-12-17T18:25:40Z",
   "source": "https://cac.bcr.com.ar/es",
   "sourceName": "Camara Arbitral de Cereales (BCR), pizarra Rosario",
   "byMonth": {
@@ -16,8 +16,8 @@
       "pricePerTn": 570000
     },
     "2026-12": {
-      "date": "2026-12-15",
-      "pricePerTn": 560000
+      "date": "2026-12-16",
+      "pricePerTn": 555000
     }
   }
 }
